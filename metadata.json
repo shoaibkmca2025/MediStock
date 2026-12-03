@@ -1,0 +1,6 @@
+{
+  "name": "Medistock",
+  "description": "Pharmacy inventory, batch tracking, procurement, FEFO counter sales, and explainable reorder intelligence workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
